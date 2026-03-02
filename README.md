@@ -1,0 +1,1 @@
+# Bentar yakk, lagi proses bikin Frontend nya dulu, buat guideline BE sudah gw bikin, cek aja di folder Backend-nest
